@@ -4,7 +4,7 @@ layout: page
 ---
 
 ## 2026
-- Di Nunzio G. M., Ralli N., Smaadahl H., Salgado A., **Carvalho S.**, Fleischmann K., Schmitz K., Vezzani F. (2026) "Exploring the Human–AI Continuum in Terminology Management: Towards Evaluation Criteria for LLM-Assisted Terminology Work ", Journal of Digital Terminology and Lexicography, 2(2), 93-113. [DOI: 10.25430/pupj.jdtl.1797342181](https://jdtl.padovauniversitypress.it/2026/2/6).
+- Di Nunzio G. M., Ralli N., Smaadahl H., Salgado A., **Carvalho S.**, Fleischmann K., Schmitz K., Vezzani F. (2026). "Exploring the Human–AI Continuum in Terminology Management: Towards Evaluation Criteria for LLM-Assisted Terminology Work ", Journal of Digital Terminology and Lexicography, 2(2), 93-113. [DOI: 10.25430/pupj.jdtl.1797342181](https://jdtl.padovauniversitypress.it/2026/2/6).
 
 - McCrae, J. P., Gkirtzou, K., Khan, F., Martín Chozas, P., **Carvalho, S.**, & Canning, E. (Eds.) (2026). *Proceedings of the 10th Workshop on Linked Data in Linguistics (LDL-2026) @ LREC 2026*. 12 May, Palma, Mallorca, Spain. ELRA Language Resources Association. ISBN: 9789027234315.[https://doi.org/10.1075/tlrp.25.08sal](https://doi.org/10.1075/tlrp.25.08sal).
 
